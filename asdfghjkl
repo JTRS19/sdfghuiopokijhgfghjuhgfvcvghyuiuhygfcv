@@ -1,0 +1,10 @@
+#INPUT THE VALUE OF TERMS
+N = int(input("ENTER THE VALUE OF TERMS:"))
+
+SUM = 0 #INTIALISE
+I = 1 #INITALISE
+while I<=N: #IOOP WILL RUN FROM 1 to n
+    sum = sum+I
+    i = i +1
+
+print("\nsum = " , sum)
